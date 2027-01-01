@@ -21,7 +21,7 @@
     "semver": "^7.7.4"
   },
   "devDependencies": {
-    "@types/node": "^25.0.0",
+    "@types/node": "^25.9.13",
     "@yarnpkg/builder": "^4.2.3",
     "@yarnpkg/cli-dist": "^4.14.1",
     "rimraf": "5.0.0",
